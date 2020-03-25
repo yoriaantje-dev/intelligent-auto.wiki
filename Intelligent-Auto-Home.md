@@ -11,3 +11,17 @@ IntelligentAuto is a Qt-based infotainment center for your current Linux OpenAut
 * Read Vehicle OBD-II Data
 * Themes (Dark/Light Mode and Accent Colors)
 * Brightness Controll (simulated)
+
+## Some Screenshots off the application:
+
+![home](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/home.png)
+
+![openauto_maps](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/openauto_maps.png)
+
+![openauto_spotify](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/openauto_spotify.png)
+
+![media](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/media.png)
+
+![data](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/data.png)
+
+![settings](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/settings.png)
