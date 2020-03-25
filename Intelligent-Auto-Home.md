@@ -12,7 +12,7 @@ IntelligentAuto is a Qt-based infotainment center for your current Linux OpenAut
 * Themes (Dark/Light Mode and Accent Colors)
 * Brightness Controll (simulated)
 
-## Some Screenshots off the application:
+## Some Screenshots from the Application:
 
 ![home](https://github.com/rsjudka/intelligent-auto/blob/master/docs/imgs/home.png)
 
