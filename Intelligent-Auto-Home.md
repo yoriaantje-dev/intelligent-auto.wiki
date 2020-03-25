@@ -1,9 +1,9 @@
-# Welcome to to Intelligent Auto Wiki
+Welcome to to Intelligent Auto Wiki
 
-## What is Intelligent Auto?
+# What is Intelligent Auto?
 IntelligentAuto is a Qt-based infotainment center for your current Linux OpenAuto installation!
 
-Main features include:
+### Main features include:
 * Volume Control
 * Responsive UI (Auto-Adjusts to any Screen Size)
 * Embedded OpenAuto
