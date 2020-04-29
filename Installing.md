@@ -22,7 +22,8 @@ It is also recommended to fully update your system, to do this on a Raspberry Pi
 sudo su
 apt-get update
 apt-get upgrade -y
-sudo apt full-upgrade
+apt-get update
+sudo apt full-upgrade -y
 apt-get autoclean
 apt-get autoremove
 apt-get check
